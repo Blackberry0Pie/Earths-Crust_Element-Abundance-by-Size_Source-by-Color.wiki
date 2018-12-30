@@ -1,0 +1,1 @@
+![Image](https://github.com/Blackberry0Pie/Earths-Crust_Element-Abundance-by-Size_Source-by-Color/blob/master/Earths%20Crust_Element%20Abundance%20by%20Size_Source%20by%20Color.png)
